@@ -1,0 +1,16 @@
+technician,customer,address,city,date,start_time,end_time,service_type,status,priority
+Ravi Kumar,Sharma Appliances,MG Road,Bangalore,2024-11-27,09:00,10:30,AC Repair,Scheduled,High
+Priya Menon,Sharma Appliances,MG Road,Bangalore,2024-11-27,09:30,11:00,Refrigerator,Scheduled,Medium
+Ravi Kumar,Kumar Electronics,JP Nagar,Bangalore,2024-11-27,10:00,11:30,Washing Machine,Scheduled,Low
+Amit Patel,Gupta Traders,Koramangala,Bangalore,2024-11-27,09:00,10:00,AC Repair,Scheduled,High
+Priya Menon,Singh Enterprises,Whitefield,Bangalore,2024-11-27,11:30,13:00,Microwave,Scheduled,Medium
+Deepa Nair,Reddy Store,Indiranagar,Bangalore,2024-11-27,09:00,10:30,Refrigerator,Scheduled,High
+Amit Patel,Reddy Store,Indiranagar,Bangalore,2024-11-27,09:30,11:00,AC Repair,Scheduled,Medium
+Ravi Kumar,Patel House,BTM Layout,Bangalore,2024-11-27,14:00,15:30,Washing Machine,Scheduled,Low
+Deepa Nair,Joshi Clinic,HSR Layout,Bangalore,2024-11-27,11:00,12:30,AC Repair,Scheduled,High
+Suresh Babu,Khan Textiles,Jayanagar,Bangalore,2024-11-27,09:00,10:30,Refrigerator,Scheduled,Medium
+Suresh Babu,Meena Bazaar,Malleshwaram,Bangalore,2024-11-27,10:00,11:30,AC Repair,Scheduled,Low
+Deepa Nair,Patel House,BTM Layout,Bangalore,2024-11-27,14:00,15:30,Microwave,Scheduled,Medium
+Amit Patel,Jain Brothers,Electronic City,Bangalore,2024-11-27,14:00,15:30,Washing Machine,Scheduled,High
+Priya Menon,Nair Stores,Marathahalli,Bangalore,2024-11-27,14:30,16:00,AC Repair,Scheduled,Medium
+Ravi Kumar,Das Enterprises,Hebbal,Bangalore,2024-11-27,16:00,17:30,Refrigerator,Scheduled,Low
